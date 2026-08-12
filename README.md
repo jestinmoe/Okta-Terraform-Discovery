@@ -1,4 +1,4 @@
-# MN — Okta → Terraform Discovery (Python)
+# Okta → Terraform Discovery (Python)
 
 A Python port of `../discover.sh` with **full `okta/okta` (~> 4.0) provider
 coverage**, including the tenant's **custom Okta user-profile attributes**
@@ -15,11 +15,10 @@ any Okta resource — it only issues `GET` requests and writes local `.tf` files
 ## Usage
 
 ```bash
-# From this MN/ directory:
-export OKTA_ORG_NAME=dev-12345          # the REAL org subdomain, not sso.jestin.moe
+export OKTA_ORG_NAME=dev-12345          
 export OKTA_API_TOKEN=00abc...
 export OKTA_BASE_URL=okta.com           # or oktapreview.com for sandbox orgs
-export INCLUDE_USERS=true               # optional — see note below
+export INCLUDE_USERS=false              
 
 python3 discover.py                     # writes .tf files into ./generated/
 ```
